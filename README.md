@@ -8,6 +8,8 @@
 
 <p align="center">A slowly moving split-flap clock for Fire TV, Android TV, and Google TV.</p>
 
+<p align="center"><strong><a href="https://github.com/jeremykenedy/fire-tv-toolkit#desktop-app">Install with Fire TV Toolkit</a></strong><br>Download Toolkit for macOS, Windows or Linux, connect your TV and open <a href="https://github.com/jeremykenedy/fire-tv-toolkit/blob/main/docs/DESKTOP.md#install-all-screensavers">Screensavers</a>.</p>
+
 <p align="center">
   <a href="https://github.com/jeremykenedy/split-flap-drift/releases"><img src="https://img.shields.io/github/v/release/jeremykenedy/split-flap-drift?display_name=tag&amp;label=release" alt="Latest release"></a>
   <a href="https://github.com/jeremykenedy/split-flap-drift/releases"><img src="https://img.shields.io/github/downloads/jeremykenedy/split-flap-drift/total?label=downloads" alt="Downloads"></a>
